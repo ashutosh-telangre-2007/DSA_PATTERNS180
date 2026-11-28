@@ -11,7 +11,7 @@ class Solution:
         for num in li:
             if count==0:
                 candidate = num
-                count=1
+    
             
             if candidate==num:
                 count+=1
