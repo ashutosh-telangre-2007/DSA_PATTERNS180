@@ -9,9 +9,9 @@ class Solution:
             return li[0]  
         
         if li[0] > li[1]:      # IF FIRST ELEMENT IS PEAK
-            return li[0] 
+            return 0 
         if li[n-1] > li[n-2] :   # IF THE LAST ELEMENT IS PEAK
-            return li[n-1]
+            return n-1
         
         low = 1
         high = n-2
@@ -21,7 +21,7 @@ class Solution:
             mid = (low+high)//2
             
             if li[mid-1] < li[mid] > li[mid+1]:
-                return li[mid]
+                return mid
             elif li[mid-1] < li[mid]:
                 low = mid+1
             elif li[mid] > li[mid+1]:
